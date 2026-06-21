@@ -12,7 +12,7 @@ export function SpendChart({ slices }: { slices: CategorySlice[] }) {
   return (
     <section className="bg-paper text-ink rounded shadow-card mb-4 px-6 py-5">
       <p className="font-mono text-[13px] font-bold tracking-[0.14em] uppercase text-ink mb-3">
-        Where it's going
+        Where it&apos;s going
       </p>
       <div className="flex flex-col sm:flex-row items-center gap-4">
         <div className="w-[160px] h-[160px] shrink-0">
